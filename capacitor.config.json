@@ -1,0 +1,6 @@
+{
+  "appId": "com.wam.worldadsmarketing",
+  "appName": "World Ads Marketing",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
