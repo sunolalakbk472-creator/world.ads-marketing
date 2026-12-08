@@ -1,0 +1,9 @@
+{
+  "name": "world-ads-marketing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WAM responsive advertising network front-end starter",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
